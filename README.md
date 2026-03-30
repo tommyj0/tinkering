@@ -4,7 +4,7 @@
 
 Some mini-projects & utilities
 
-## Projects
+## Targets
 
 ### tj-xxd
 
